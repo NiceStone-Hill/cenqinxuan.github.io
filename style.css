@@ -184,11 +184,11 @@ a {
 
 /* Keep personal context visible while the research content is read. */
 .academic-layout {
-  width: min(1180px, calc(100% - 40px));
+  width: min(1240px, calc(100% - 40px));
   margin: 0 auto;
   display: grid;
-  grid-template-columns: 248px minmax(0, 1fr);
-  gap: 52px;
+  grid-template-columns: 276px minmax(0, 1fr);
+  gap: clamp(28px, 4vw, 52px);
   align-items: start;
 }
 
@@ -334,7 +334,7 @@ p {
 
 .profile-card {
   position: relative;
-  padding: 13px;
+  padding: 18px;
   border-radius: 22px;
   overflow: hidden;
 }
@@ -353,7 +353,7 @@ p {
   border-radius: 22px;
   overflow: hidden;
   aspect-ratio: 1 / 1;
-  margin-bottom: 12px;
+  margin-bottom: 16px;
   background: var(--bg-soft);
 }
 
@@ -370,12 +370,19 @@ p {
 
 .profile-name {
   position: relative;
-  margin: 0 0 5px;
+  margin: 0 0 8px;
   color: var(--text);
   font-size: 20px;
-  line-height: 1.1;
+  line-height: 1.25;
   letter-spacing: -0.045em;
   font-weight: 700;
+}
+
+.profile-name span {
+  margin-inline-start: 0.35em;
+  white-space: nowrap;
+  font-size: 0.82em;
+  letter-spacing: normal;
 }
 
 .profile-role {
@@ -420,14 +427,14 @@ p {
 .profile-divider {
   position: relative;
   height: 1px;
-  margin: 16px 0 12px;
+  margin: 18px 0 16px;
   background: var(--line);
 }
 
 .profile-details {
   position: relative;
   display: grid;
-  gap: 9px;
+  gap: 11px;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -805,20 +812,21 @@ li {
 
   .profile-card {
     display: grid;
-    grid-template-columns: 100px minmax(0, 1fr);
-    column-gap: 18px;
+    grid-template-columns: min(100px, 30%) minmax(0, 1fr);
+    column-gap: 16px;
+    padding: 16px;
     align-items: center;
   }
 
   .avatar-wrap {
-    grid-row: span 4;
+    grid-row: span 2;
     margin: 0;
     border-radius: 16px;
   }
 
   .profile-divider,
   .profile-details { grid-column: 1 / -1; }
-  .profile-divider { margin-top: 16px; }
+  .profile-role { margin-bottom: 0; }
   .profile-location { margin: 5px 0 0; }
   .hero { padding-top: 46px; }
   .meta-block {
