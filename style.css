@@ -348,12 +348,18 @@ p {
 }
 
 .avatar-wrap {
+  display: block;
   position: relative;
   border-radius: 22px;
   overflow: hidden;
   aspect-ratio: 1 / 1;
   margin-bottom: 12px;
   background: var(--bg-soft);
+}
+
+.avatar-wrap:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
 }
 
 .avatar {
